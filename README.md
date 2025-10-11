@@ -1,7 +1,7 @@
 # 👋 Olá, eu sou o Rodrigo Sousa!
 
 🎯 **Cientista de Dados & Desenvolvedor Full Stack**  
-💡 Especialista em IA Generativa, LLMs, ETL, .NET, Python, Web/Mobile/Desktop  
+💡 Cientista de Dados | Desenvolvedor Python | Mestrando em Inteligência Computacional e Ciência de Dados pela UFPA  
 🌎 Brasil
 [💼 LinkedIn](https://www.linkedin.com/in/rodrigo-sdev)
 
