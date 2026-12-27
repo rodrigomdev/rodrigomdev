@@ -121,4 +121,4 @@ Atualmente sou **Custom Software Engineering Analyst (Data Scientist — ML & Ge
 
 ---
 
-📫 Contato: [rodrigo.martins@icen.ufpa.br](mailto:rodrigo.martins@icen.ufpa.br) · [rodrigo.martins@outlook.com](mailto:rodrigo.martins@outlook.com) · 🌐 [rodrigomdev.github.io](https://rodrigomdev.github.io/)
+📬 Contato principal: [LinkedIn](https://www.linkedin.com/in/rodrigo-sdev) · [Currículo Lattes](https://lattes.cnpq.br/3993822628530255) · [ORCID](https://orcid.org/0009-0004-6724-818X) · Acadêmico: [rodrigo.martins@icen.ufpa.br](mailto:rodrigo.martins@icen.ufpa.br) · 🌐 [rodrigomdev.github.io](https://rodrigomdev.github.io/)
