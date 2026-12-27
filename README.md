@@ -4,7 +4,7 @@
 
 📍 Parauapebas, PA, Brasil · 🎓 PPGCC / ICEN / UFPA
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-rodrigomdev.github.io-006B5D?style=for-the-badge&logo=githubpages&logoColor=white)](https://rodrigomdev.github.io/rodrigomdev/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-rodrigomdev.github.io-006B5D?style=for-the-badge&logo=githubpages&logoColor=white)](https://rodrigomdev.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigo-sdev)
 [![Lattes](https://img.shields.io/badge/Lattes-CNPq-1A5276?style=for-the-badge&logo=academia&logoColor=white)](https://lattes.cnpq.br/3993822628530255)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6724--818X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6724-818X)
@@ -121,4 +121,4 @@ Atualmente sou **Custom Software Engineering Analyst (Data Scientist — ML & Ge
 
 ---
 
-📫 Contato: [rodrigo.martins@icen.ufpa.br](mailto:rodrigo.martins@icen.ufpa.br) · [rodrigo.martins@outlook.com](mailto:rodrigo.martins@outlook.com) · 🌐 [rodrigomdev.github.io/rodrigomdev](https://rodrigomdev.github.io/rodrigomdev/)
+📫 Contato: [rodrigo.martins@icen.ufpa.br](mailto:rodrigo.martins@icen.ufpa.br) · [rodrigo.martins@outlook.com](mailto:rodrigo.martins@outlook.com) · 🌐 [rodrigomdev.github.io](https://rodrigomdev.github.io/)
